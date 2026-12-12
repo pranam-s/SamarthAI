@@ -103,6 +103,9 @@ jobs:
             -e DATABASE_URL="sqlite+aiosqlite:///./app.db" \
             -p 8000:8000 \
             samarth-ai:${{ github.sha }}
-          sleep 5
+          for attempt in $(seq 1 15); do
+            if curl -fs http://localhost:8000/ >/dev/null; then break; fi
+            sleep 2
+          done
           curl -f http://localhost:8000/ || exit 1
           docker stop samarth-test
