@@ -79,8 +79,9 @@ records that limitation.
 
 ## Verify
 
-These are the repo's quality gates; every one was run green on the current
-revision (numbers in docs/STATUS.md and docs/EVALUATION.md).
+These are the repo's quality gates; they were run green locally on the
+current revision (numbers in docs/STATUS.md and docs/EVALUATION.md), and CI
+on GitHub Actions runs the same gates.
 
 ```bash
 uv run ruff format --check .   # formatting
@@ -93,11 +94,11 @@ uv run alembic upgrade head    # migration chain against a fresh database
 
 CI (GitHub Actions) runs the same gates plus a coverage floor of 95% on
 `core/`, `db/`, `models.py`, and `schemas.py` (currently 469/469 statements,
-100%). Actions are disabled on the repository to keep spend at zero; the
-workflow is kept runnable and was validated by executing every job's commands
-locally. For why reported coverage on `api.py`/`services.py`/`ui.py` is a
-lower bound, see docs/EVALUATION.md (coverage.py misses code resumed after
-aiosqlite awaits).
+100%). GitHub Actions is enabled on the repository and runs the workflow on
+pushes and pull requests to `main`; the workflow was also validated by
+executing every job's commands locally. For why reported coverage on
+`api.py`/`services.py`/`ui.py` is a lower bound, see docs/EVALUATION.md
+(coverage.py misses code resumed after aiosqlite awaits).
 
 ## API overview
 
