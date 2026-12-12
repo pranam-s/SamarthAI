@@ -82,6 +82,8 @@ jobs:
           assert not missing, f'migration smoke: missing tables {missing}'
           print('migration smoke: all 4 tables present')
           "
+        env:
+          DATABASE_URL: "sqlite+aiosqlite:///./ci_migrations_smoke.db"
 
   docker:
     name: Docker Build
