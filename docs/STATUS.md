@@ -1,10 +1,9 @@
 # Status: honest state
 
-Updated: 2026-12-22 (IST): v0.7.1 in preparation on the recreated
-repository. The gate record below is the 2026-09-18 v0.7.0 run, retained
-as the last full local gate record. A-28 (Alembic) executed per the recorded six-step plan, decision in
-docs/adr/0001. All gates re-run from a clean tree (nothing uncommitted)
-immediately before this update.
+Updated: 2026-12-22 (IST): v0.7.1 released from the recreated repository
+(CI green on GitHub Actions at the tagged commit). The gate record below
+is the 2026-09-18 v0.7.0 run, retained as the historical local gate record. A-28 (Alembic) executed per the recorded six-step plan, decision in
+docs/adr/0001. Gates were re-run from a clean tree for that record.
 
 ## Final gate, 2026-09-18 (clean tree, real output)
 

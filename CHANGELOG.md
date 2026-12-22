@@ -6,6 +6,8 @@ All notable changes to Samarth AI are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-22
+
 ### Fixed
 
 - Documentation sync: STATUS records GitHub Actions as enabled and the
