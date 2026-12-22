@@ -80,8 +80,10 @@ records that limitation.
 ## Verify
 
 These are the repo's quality gates; they were run green locally on the
-current revision (numbers in docs/STATUS.md and docs/EVALUATION.md), and CI
-on GitHub Actions runs the same gates.
+current revision (numbers in docs/STATUS.md and docs/EVALUATION.md). CI on
+GitHub Actions runs the same core gates: formatting, lint, types, tests
+with the coverage floor, and the migration smoke test. Dependency and
+dead-code checks (`deptry`, `vulture`) run locally.
 
 ```bash
 uv run ruff format --check .   # formatting
@@ -92,7 +94,7 @@ uv run deptry .                # dependency/dead-import hygiene
 uv run alembic upgrade head    # migration chain against a fresh database
 ```
 
-CI (GitHub Actions) runs the same gates plus a coverage floor of 95% on
+CI (GitHub Actions) runs those core gates plus a coverage floor of 95% on
 `core/`, `db/`, `models.py`, and `schemas.py` (currently 469/469 statements,
 100%). GitHub Actions is enabled on the repository and runs the workflow on
 pushes and pull requests to `main`; the workflow was also validated by

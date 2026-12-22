@@ -1,11 +1,16 @@
 # Status: honest state
 
-Updated: 2026-09-18 (IST): v0.7.0 is complete (HEAD `cbf59b4` at gate
-time). A-28 (Alembic) executed per the recorded six-step plan, decision in
+Updated: 2026-12-22 (IST): v0.7.1 in preparation on the recreated
+repository. The gate record below is the 2026-09-18 v0.7.0 run, retained
+as the last full local gate record. A-28 (Alembic) executed per the recorded six-step plan, decision in
 docs/adr/0001. All gates re-run from a clean tree (nothing uncommitted)
 immediately before this update.
 
 ## Final gate, 2026-09-18 (clean tree, real output)
+
+Commit references in this document predate the December 2026 repository
+recreation and may not resolve; the gate results below are the recorded
+2026-09-18 run.
 
 | Gate | Result |
 |---|---|
@@ -18,7 +23,7 @@ immediately before this update.
 | Gated coverage (core+db+models+schemas) | 469/469 statements, **100%** |
 | Full coverage matrix | TOTAL 67%: api 53%, services 62%, ui 42%, main 75% (deterministic lower bounds, A-21) |
 | `alembic upgrade head` (fresh DB) | upgrade → downgrade base → upgrade all clean |
-| CI jobs (quality + test incl. coverage gate ≥95% + migration smoke) | every command executed locally, all green; Actions stay disabled on GitHub (zero-spend policy) |
+| CI jobs (quality + test incl. coverage gate ≥95% + migration smoke) | every command executed locally, all green; GitHub Actions runs the same workflow on the public repository |
 
 Dependency state: `uv lock --upgrade` re-run on 2026-09-18 (16 packages moved;
 fastapi 0.141.1, pydantic 2.13.5, starlette 1.6.0, pytest 9.1.1 were

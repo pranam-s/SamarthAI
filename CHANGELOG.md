@@ -6,6 +6,14 @@ All notable changes to Samarth AI are documented here. Format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Documentation sync: STATUS records GitHub Actions as enabled and the
+  2026-09-18 gate run as historical; the README gate list now matches CI.
+- December maintenance now part of this release: dependency bumps
+  (pypdf, PyJWT, certifi, dnspython, pyasn1, Mako), the `ui.py`
+  working-directory fix, and the CI container-readiness poll.
+
 ### Security
 
 - Dependabot alert triage (docs/AUDIT.md A-29): 66 alerts on record, **0

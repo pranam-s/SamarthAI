@@ -1,6 +1,6 @@
 # PRD: Samarth AI Resume Platform
 
-Version 0.4 · 2026-09-09
+Version 0.7 · 2026-09-09
 
 ## What it does
 
