@@ -82,7 +82,7 @@ records that limitation.
 These are the repo's quality gates; they were run green locally on the
 current revision (numbers in docs/STATUS.md and docs/EVALUATION.md). CI on
 GitHub Actions runs the same core gates: formatting, lint, types, tests
-with the coverage floor, and the migration smoke test. Dependency and
+with the coverage floor, and the migration smoke test, and the Docker image build (Docker Build). Dependency and
 dead-code checks (`deptry`, `vulture`) run locally.
 
 ```bash
